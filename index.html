@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nayandhana Gangadharan | AI & Data Science Specialist & Software Engineer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Nayandhana Gangadharan - Artificial Intelligence & Data Science Undergraduate specializing in Java, Python, Machine Learning, and Data Analytics. Building high-impact software experiences.">
+  <meta name="keywords" content="Nayandhana Gangadharan, AI, Data Science, Machine Learning, Software Engineer, Java, Python, SQL, Portfolio, Nandha Engineering College">
+  <meta name="author" content="Nayandhana Gangadharan">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nayandhana.dev/">
+  <meta property="og:title" content="Nayandhana Gangadharan | AI & Data Science Specialist">
+  <meta property="og:description" content="Building intelligent software solutions through Java, Python, Machine Learning, and Data Analytics. Explore selected projects, technical expertise, and academic milestones.">
+  <meta property="og:image" content="assets/profile.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Nayandhana Gangadharan | AI & Data Science Specialist">
+  <meta property="twitter:description" content="Building intelligent software solutions through Java, Python, Machine Learning, and Data Analytics.">
+  <meta property="twitter:image" content="assets/profile.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  
+  <!-- Google Fonts (Poppins & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Background Decorative Glowing Blobs -->
+  <div class="blob-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Interactive Global Mouse Glow Tracker -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- 1. Floating Glassmorphism Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo" onclick="scrollToSection('hero')">
+        <span class="logo-text">NG</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-links-container" id="navLinksContainer">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active" onclick="closeMobileMenu()">Home</a></li>
+          <li><a href="#about" class="nav-link" onclick="closeMobileMenu()">About</a></li>
+          <li><a href="#skills" class="nav-link" onclick="closeMobileMenu()">Skills</a></li>
+          <li><a href="#projects" class="nav-link" onclick="closeMobileMenu()">Projects</a></li>
+          <li><a href="#education" class="nav-link" onclick="closeMobileMenu()">Education</a></li>
+          <li><a href="#certifications" class="nav-link" onclick="closeMobileMenu()">Certifications</a></li>
+          <li><a href="#contact" class="nav-link" onclick="closeMobileMenu()">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrapper">
+          <a href="#" class="btn btn-secondary nav-btn" onclick="triggerResumePrint(event)">
+            <i data-lucide="download" class="btn-icon"></i>Resume
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="content-container">
+
+    <!-- 2. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <!-- Hero Left Side: Brand Text & Actions -->
+        <div class="hero-text-block">
+          <div class="hero-eyebrow">Hello, I'm</div>
+          <h1 class="hero-title">
+            Artificial Intelligence <br>
+            <span class="gradient-text">&amp;</span> <br>
+            Data Science Undergraduate
+          </h1>
+          <p class="hero-subheading">
+            Building intelligent software experiences through programming, machine learning, and thoughtful design.
+          </p>
+          <div class="hero-signature-block">
+            <span class="hero-signature">Nayandhana Gangadharan</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" onclick="scrollToSection('projects')">
+              View Projects <i data-lucide="arrow-up-right" class="btn-icon-right"></i>
+            </a>
+            <a href="#" class="btn btn-secondary" onclick="triggerResumePrint(event)">
+              <i data-lucide="download" class="btn-icon"></i>Download Resume
+            </a>
+            <a href="#contact" class="btn btn-tertiary" onclick="scrollToSection('contact')">
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Side: Glassmorphism Card with Portrait -->
+        <div class="hero-card-block">
+          <div class="profile-glass-card hover-tilt" id="heroProfileCard">
+            <div class="profile-image-container">
+              <img src="assets/profile.png" alt="Nayandhana Gangadharan - AI & Data Science Graphic" class="profile-image" loading="lazy">
+              <div class="badge-status-glow">
+                <span class="status-indicator"></span>
+                Available for Internships &amp; Roles
+              </div>
+            </div>
+            <div class="profile-details">
+              <h3 class="profile-name">Nayandhana Gangadharan</h3>
+              <div class="profile-info-row">
+                <i data-lucide="graduation-cap" class="profile-icon"></i>
+                <div class="profile-info-text">
+                  <span class="profile-label">Institution</span>
+                  <span class="profile-val">Nandha Engineering College</span>
+                </div>
+              </div>
+              <div class="profile-info-row">
+                <i data-lucide="award" class="profile-icon"></i>
+                <div class="profile-info-text">
+                  <span class="profile-label">Degree</span>
+                  <span class="profile-val">B.Tech (AI &amp; DS)</span>
+                </div>
+              </div>
+              <div class="profile-stats-mini">
+                <div class="mini-stat">
+                  <span class="mini-label">CGPA</span>
+                  <span class="mini-val">8.676</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-label">Graduation</span>
+                  <span class="mini-val">2027</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.5 Trust / Technology Marquee -->
+    <div class="marquee-section">
+      <div class="marquee-title-wrapper">
+        <span class="marquee-title">TECHNICAL ECOSYSTEM</span>
+      </div>
+      <div class="marquee-container">
+        <div class="marquee-track">
+          <!-- First set of items -->
+          <div class="marquee-item"><i data-lucide="code" class="marquee-icon"></i>Java</div>
+          <div class="marquee-item"><i data-lucide="terminal" class="marquee-icon"></i>Python</div>
+          <div class="marquee-item"><i data-lucide="database" class="marquee-icon"></i>SQL</div>
+          <div class="marquee-item"><i data-lucide="brain" class="marquee-icon"></i>Machine Learning</div>
+          <div class="marquee-item"><i data-lucide="bar-chart-2" class="marquee-icon"></i>Data Analytics</div>
+          <div class="marquee-item"><i data-lucide="git-branch" class="marquee-icon"></i>Git</div>
+          <div class="marquee-item"><i data-lucide="github" class="marquee-icon"></i>GitHub</div>
+          <div class="marquee-item"><i data-lucide="layout" class="marquee-icon"></i>Figma</div>
+          <div class="marquee-item"><i data-lucide="pen-tool" class="marquee-icon"></i>Canva</div>
+          <div class="marquee-item"><i data-lucide="check-circle" class="marquee-icon"></i>Problem Solving</div>
+          <!-- Duplicate set for infinite loop -->
+          <div class="marquee-item"><i data-lucide="code" class="marquee-icon"></i>Java</div>
+          <div class="marquee-item"><i data-lucide="terminal" class="marquee-icon"></i>Python</div>
+          <div class="marquee-item"><i data-lucide="database" class="marquee-icon"></i>SQL</div>
+          <div class="marquee-item"><i data-lucide="brain" class="marquee-icon"></i>Machine Learning</div>
+          <div class="marquee-item"><i data-lucide="bar-chart-2" class="marquee-icon"></i>Data Analytics</div>
+          <div class="marquee-item"><i data-lucide="git-branch" class="marquee-icon"></i>Git</div>
+          <div class="marquee-item"><i data-lucide="github" class="marquee-icon"></i>GitHub</div>
+          <div class="marquee-item"><i data-lucide="layout" class="marquee-icon"></i>Figma</div>
+          <div class="marquee-item"><i data-lucide="pen-tool" class="marquee-icon"></i>Canva</div>
+          <div class="marquee-item"><i data-lucide="check-circle" class="marquee-icon"></i>Problem Solving</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-header">
+        <h2 class="section-title">Driven by Curiosity,<br><span class="gradient-text">Focused on Impact.</span></h2>
+      </div>
+      <div class="about-grid">
+        <!-- Left Side: Professional 3D Asset Frame -->
+        <div class="about-visual hover-tilt">
+          <div class="visual-glass-frame">
+            <div class="visual-accent-dot"></div>
+            <div class="visual-grid-overlay"></div>
+            <!-- Standard text display if visual assets fail, hidden behind grid -->
+            <div class="visual-text-bg">AI &amp; DS</div>
+            <div class="visual-stats-showcase">
+              <span class="stat-highlight">Java</span>
+              <span class="stat-highlight">Python</span>
+              <span class="stat-highlight">ML Models</span>
+              <span class="stat-highlight">Data Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Narrative and Stats Grid -->
+        <div class="about-details">
+          <div class="about-narrative">
+            <p>
+              I am an Artificial Intelligence & Data Science undergraduate at Nandha Engineering College (B.Tech, Class of 2027) with a passion for software engineering, full-stack design, and machine learning. Driven by curiosity and focused on impact, I specialize in combining algorithmic foundations (like Java, Python, and SQL) with creative design principles to build software that is both technically robust and user-centric.
+            </p>
+            <p>
+              Over my years of academic study and self-directed engineering, I have enjoyed transforming complex problems into clean, digital architectures. Whether optimizing patient intake at a hospital with electronic records, wiring mechanical safety overrides in IoT gas leakage detectors, or managing backend receipt data in POS software, I maintain a strict attention to code quality and interface detail.
+            </p>
+            <p>
+              I thrive in collaborative workspaces, value a relentless learning mindset, and aim to work with forward-thinking engineering teams on products that bridge heavy technical capabilities with clean, modern human interactions.
+            </p>
+          </div>
+
+          <!-- Animated Statistics Grid -->
+          <div class="stats-grid">
+            <div class="stat-card glass-card hover-lift">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="graduation-cap" class="stat-icon"></i>
+              </div>
+              <div class="stat-numbers">8.676</div>
+              <div class="stat-label">CGPA</div>
+            </div>
+            <div class="stat-card glass-card hover-lift">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="briefcase" class="stat-icon"></i>
+              </div>
+              <div class="stat-numbers" data-target="3">3+</div>
+              <div class="stat-label">Featured Projects</div>
+            </div>
+            <div class="stat-card glass-card hover-lift">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="award" class="stat-icon"></i>
+              </div>
+              <div class="stat-numbers" data-target="5">5+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-card glass-card hover-lift">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="clock" class="stat-icon"></i>
+              </div>
+              <div class="stat-numbers" data-target="3">3+</div>
+              <div class="stat-label">Years Learning</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="section-header centered">
+        <div class="section-eyebrow">EXPERT MATRIX</div>
+        <h2 class="section-title">Technical Capabilities</h2>
+        <p class="section-subtitle">A curated map of my programming proficiencies, core knowledge domains, tools, and professional strengths.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming -->
+        <div class="skill-category-card glass-card hover-lift">
+          <div class="category-header">
+            <div class="category-icon-box bg-blue">
+              <i data-lucide="code" class="category-icon"></i>
+            </div>
+            <h3 class="category-title">Programming</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">Java</span>
+              <span class="skill-level">Advanced / OOP</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Python</span>
+              <span class="skill-level">Machine Learning / Data</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">SQL</span>
+              <span class="skill-level">Database Design &amp; Queries</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Core Knowledge -->
+        <div class="skill-category-card glass-card hover-lift">
+          <div class="category-header">
+            <div class="category-icon-box bg-sky">
+              <i data-lucide="brain" class="category-icon"></i>
+            </div>
+            <h3 class="category-title">Core Knowledge</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">Data Structures</span>
+              <span class="skill-level">Algorithms &amp; Logic</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Algorithms</span>
+              <span class="skill-level">Efficiency &amp; Design</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Machine Learning</span>
+              <span class="skill-level">Models &amp; Evaluation</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Data Analytics</span>
+              <span class="skill-level">Processing &amp; Insights</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Problem Solving</span>
+              <span class="skill-level">Algorithmic Optimizations</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category-card glass-card hover-lift">
+          <div class="category-header">
+            <div class="category-icon-box bg-slate">
+              <i data-lucide="cpu" class="category-icon"></i>
+            </div>
+            <h3 class="category-title">Tools</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">Git</span>
+              <span class="skill-level">Version Control</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">GitHub</span>
+              <span class="skill-level">Collaborative Codebases</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Figma</span>
+              <span class="skill-level">Interface Prototyping</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Canva</span>
+              <span class="skill-level">Asset Branding</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Professional Skills -->
+        <div class="skill-category-card glass-card hover-lift">
+          <div class="category-header">
+            <div class="category-icon-box bg-indigo">
+              <i data-lucide="users" class="category-icon"></i>
+            </div>
+            <h3 class="category-title">Professional Skills</h3>
+          </div>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">Communication</span>
+              <span class="skill-level">Technical Presentation</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Teamwork</span>
+              <span class="skill-level">Cross-functional Harmony</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Debugging</span>
+              <span class="skill-level">Systematic Issue Isolation</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Continuous Learning</span>
+              <span class="skill-level">Rapid Tech Adaptation</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Selected Projects -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="section-header">
+        <div class="section-eyebrow">PORTFOLIO SHOWCASE</div>
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-subtitle">A deep dive into three major undertakings across software engineering, hardware automation, and full-stack development.</p>
+      </div>
+
+      <div class="projects-list">
+        <!-- Project 1: Smart Hospital Management System -->
+        <article class="project-card glass-card hover-tilt">
+          <div class="project-image-box">
+            <img src="assets/project-hospital.png" alt="Smart Hospital Management System Mockup" class="project-image" loading="lazy">
+            <div class="project-year-badge">2026</div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-timeline"><i data-lucide="calendar" class="meta-icon"></i>Spring 2026</span>
+              <span class="project-role"><i data-lucide="user" class="meta-icon"></i>Frontend Dev &amp; UX Architect</span>
+            </div>
+            <h3 class="project-card-title">Smart Hospital Management System</h3>
+            <p class="project-description">
+              A comprehensive healthcare coordination system designed to automate medical workflows, digitize patient health records (EHR), and simplify appointment management. The solution replaces archaic spreadsheets with secure, interactive dashboards to reduce hospital check-in friction by 40%.
+            </p>
+            <div class="project-responsibilities">
+              <h4 class="resp-title">Core Contributions:</h4>
+              <ul class="resp-list">
+                <li>Engineered a responsive web-portal for administrative staffs, medical practitioners, and patient scheduling.</li>
+                <li>Created intuitive data layouts for health charts to present vital history parameters cleanly.</li>
+                <li>Designed strict client-side data validation protocols to secure forms and eliminate processing errors.</li>
+                <li>Collaborated on building smooth UX flow charts to ensure navigation speed under stressful clinical conditions.</li>
+              </ul>
+            </div>
+            <div class="project-tech-badges">
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">Responsive Grid</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: IoT Gas Leakage Detection with Auto Off Regulator -->
+        <article class="project-card glass-card hover-tilt">
+          <div class="project-image-box">
+            <img src="assets/project-iot.png" alt="IoT Gas Leakage Detection System Graphic" class="project-image" loading="lazy">
+            <div class="project-year-badge">2025</div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-timeline"><i data-lucide="calendar" class="meta-icon"></i>Autumn 2025</span>
+              <span class="project-role"><i data-lucide="user" class="meta-icon"></i>Hardware &amp; System Integration</span>
+            </div>
+            <h3 class="project-card-title">IoT Gas Leakage Detection with Auto Off Regulator</h3>
+            <p class="project-description">
+              A real-time safety automation framework engineered to detect Liquefied Petroleum Gas (LPG) leaks and immediately isolate the threat. When sensor levels exceed safe thresholds, the system sounds an acoustic warning, activates visual alarms, and activates a custom servo actuator to physically shut down the gas regulator valve.
+            </p>
+            <div class="project-responsibilities">
+              <h4 class="resp-title">Core Contributions:</h4>
+              <ul class="resp-list">
+                <li>Integrated hardware sensor modules with microcontroller units to support low-latency analog sampling.</li>
+                <li>Coded the real-time threshold check algorithm and trigger protocols for emergency sirens.</li>
+                <li>Designed and calibrated the servo motor physical bracket layout to guarantee complete mechanical shutoff.</li>
+                <li>Executed diagnostic testing protocols to prevent false triggers during ambient kitchen temp changes.</li>
+              </ul>
+            </div>
+            <div class="project-tech-badges">
+              <span class="tech-badge">C/C++ (Arduino)</span>
+              <span class="tech-badge">IoT Sensors</span>
+              <span class="tech-badge">Servo Controls</span>
+              <span class="tech-badge">Circuit Design</span>
+              <span class="tech-badge">Microcontrollers</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Restaurant Management System -->
+        <article class="project-card glass-card hover-tilt">
+          <div class="project-image-box">
+            <img src="assets/project-restaurant.png" alt="Restaurant Management System POS Screen" class="project-image" loading="lazy">
+            <div class="project-year-badge">2024</div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-timeline"><i data-lucide="calendar" class="meta-icon"></i>Summer 2024</span>
+              <span class="project-role"><i data-lucide="user" class="meta-icon"></i>Java Developer &amp; DB Designer</span>
+            </div>
+            <h3 class="project-card-title">Restaurant Management System</h3>
+            <p class="project-description">
+              A desktop enterprise solution configured to coordinate restaurant workflows—ranging from initial table booking and real-time ordering to point-of-sale receipt calculation. The application uses a local relational database to track menu availability and update managers on seasonal revenue distributions.
+            </p>
+            <div class="project-responsibilities">
+              <h4 class="resp-title">Core Contributions:</h4>
+              <ul class="resp-list">
+                <li>Programmed the core object-oriented structures and graphical user screens in Java.</li>
+                <li>Constructed the checkout database module to handle instantaneous invoice calculations and print receipts.</li>
+                <li>Wrote clean, optimized SQL schemas to handle real-time inventory adjustments and table occupancy states.</li>
+                <li>Created a local reporting utility that maps high-volume order metrics for restaurant administrators.</li>
+              </ul>
+            </div>
+            <div class="project-tech-badges">
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">JDBC</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">Swing / UI</span>
+              <span class="tech-badge">PDF Export</span>
+              <span class="tech-badge">Relational DB</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Education Journey -->
+    <section id="education" class="education-section scroll-reveal">
+      <div class="section-header centered">
+        <div class="section-eyebrow">ACADEMIC &amp; PROJECT PATHWAY</div>
+        <h2 class="section-title">Education Journey</h2>
+        <p class="section-subtitle">Tracing my academic training, project executions, and future milestones as a software designer.</p>
+      </div>
+
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+
+        <!-- 2023 -->
+        <div class="timeline-item">
+          <div class="timeline-node"><span class="node-year">23</span></div>
+          <div class="timeline-card glass-card hover-lift">
+            <div class="timeline-card-header">
+              <span class="timeline-card-year">2023</span>
+              <h3 class="timeline-card-title">Started B.Tech AI &amp; DS</h3>
+            </div>
+            <p class="timeline-card-desc">
+              Began academic studies in <strong>Bachelor of Technology in Artificial Intelligence and Data Science</strong> at <strong>Nandha Engineering College</strong>. Initiated deep studies in programming systems, core mathematics, and object-oriented paradigms.
+            </p>
+            <div class="timeline-meta-detail">
+              <span class="timeline-tag"><i data-lucide="map-pin" class="tag-icon"></i>Nandha Engineering College</span>
+              <span class="timeline-tag"><i data-lucide="trending-up" class="tag-icon"></i>CGPA: 8.676 (Ongoing)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2024 -->
+        <div class="timeline-item">
+          <div class="timeline-node"><span class="node-year">24</span></div>
+          <div class="timeline-card glass-card hover-lift">
+            <div class="timeline-card-header">
+              <span class="timeline-card-year">2024</span>
+              <h3 class="timeline-card-title">Restaurant Management System</h3>
+            </div>
+            <p class="timeline-card-desc">
+              Engineered a desktop-based Point-of-Sale restaurant management application. Strengthened key skills in Java OOP, database design, relational mapping via JDBC, and transactional billing logics.
+            </p>
+            <div class="timeline-meta-detail">
+              <span class="timeline-tag"><i data-lucide="briefcase" class="tag-icon"></i>Software Project</span>
+              <span class="timeline-tag"><i data-lucide="code" class="tag-icon"></i>Java &amp; SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2025 -->
+        <div class="timeline-item">
+          <div class="timeline-node"><span class="node-year">25</span></div>
+          <div class="timeline-card glass-card hover-lift">
+            <div class="timeline-card-header">
+              <span class="timeline-card-year">2025</span>
+              <h3 class="timeline-card-title">IoT Gas Leakage Detection</h3>
+            </div>
+            <p class="timeline-card-desc">
+              Designed a physical-digital IoT device utilizing analog sensors and automatic physical servo regulator shutoffs to secure residential structures against hazardous leaks.
+            </p>
+            <div class="timeline-meta-detail">
+              <span class="timeline-tag"><i data-lucide="cpu" class="tag-icon"></i>IoT Prototype</span>
+              <span class="timeline-tag"><i data-lucide="zap" class="tag-icon"></i>Automation &amp; Sensors</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2026 -->
+        <div class="timeline-item">
+          <div class="timeline-node"><span class="node-year">26</span></div>
+          <div class="timeline-card glass-card hover-lift">
+            <div class="timeline-card-header">
+              <span class="timeline-card-year">2026</span>
+              <h3 class="timeline-card-title">Smart Hospital Management System</h3>
+            </div>
+            <p class="timeline-card-desc">
+              Designed and built a responsive healthcare portal. Optimized patient intake flows and streamlined administrative scheduling through interactive EHR tables and billing panels.
+            </p>
+            <div class="timeline-meta-detail">
+              <span class="timeline-tag"><i data-lucide="globe" class="timeline-icon"></i>Web Portal</span>
+              <span class="timeline-tag"><i data-lucide="layout" class="timeline-icon"></i>UI / UX Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2027 -->
+        <div class="timeline-item">
+          <div class="timeline-node"><span class="node-year">27</span></div>
+          <div class="timeline-card glass-card hover-lift">
+            <div class="timeline-card-header">
+              <span class="timeline-card-year">2027</span>
+              <h3 class="timeline-card-title">Future Software Engineer</h3>
+            </div>
+            <p class="timeline-card-desc">
+              Graduating with a B.Tech in Artificial Intelligence &amp; Data Science. Moving forward to apply advanced technical paradigms, algorithm optimizations, and responsive system design inside high-performance engineering teams.
+            </p>
+            <div class="timeline-meta-detail">
+              <span class="timeline-tag"><i data-lucide="check-circle" class="timeline-icon"></i>Degree Completion</span>
+              <span class="timeline-tag"><i data-lucide="rocket" class="timeline-icon"></i>Industry Ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Certifications -->
+    <section id="certifications" class="certifications-section scroll-reveal">
+      <div class="section-header">
+        <div class="section-eyebrow">VERIFIED CREDENTIALS</div>
+        <h2 class="section-title">Certifications</h2>
+        <p class="section-subtitle">Professional courses and academic credentials showcasing ongoing technical expansion.</p>
+      </div>
+
+      <div class="certs-grid">
+        <!-- Cert 1 -->
+        <div class="cert-card-horizontal glass-card hover-lift">
+          <div class="cert-icon-container">
+            <i data-lucide="award" class="cert-card-icon text-blue"></i>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Cloud Computing</h3>
+            <span class="cert-issuer">NPTEL</span>
+            <p class="cert-desc">Academic verification of virtualization frameworks, server orchestration, resource algorithms, and cloud models.</p>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-card-horizontal glass-card hover-lift">
+          <div class="cert-icon-container">
+            <i data-lucide="award" class="cert-card-icon text-sky"></i>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Forest Management System (Gold Elite)</h3>
+            <span class="cert-issuer">NPTEL</span>
+            <p class="cert-desc">Awarded Gold Elite credential for core analytics, mathematical model analysis, and system optimization methodologies.</p>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="cert-card-horizontal glass-card hover-lift">
+          <div class="cert-icon-container">
+            <i data-lucide="award" class="cert-card-icon text-indigo"></i>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">UI/UX Design Certification</h3>
+            <span class="cert-issuer">Professional Course</span>
+            <p class="cert-desc">Comprehensive certification covering design systems, high-fidelity prototypes, user research, and wireframe flows.</p>
+          </div>
+        </div>
+
+        <!-- Cert 4 -->
+        <div class="cert-card-horizontal glass-card hover-lift">
+          <div class="cert-icon-container">
+            <i data-lucide="award" class="cert-card-icon text-purple"></i>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Deep Learning Workshop</h3>
+            <span class="cert-issuer">Technical Seminar</span>
+            <p class="cert-desc">Hands-on experience configuring neural networks, backpropagation math, computer vision tasks, and model optimization.</p>
+          </div>
+        </div>
+
+        <!-- Cert 5 -->
+        <div class="cert-card-horizontal glass-card hover-lift">
+          <div class="cert-icon-container">
+            <i data-lucide="award" class="cert-card-icon text-slate"></i>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Technical Paper Presentation</h3>
+            <span class="cert-issuer">VCET Engineering Symposium</span>
+            <p class="cert-desc">Authored and presented a technical research paper exploring modern engineering innovations to academic panels.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Career Vision -->
+    <section id="vision" class="vision-section scroll-reveal">
+      <div class="vision-wrapper glass-card">
+        <div class="vision-icon-quote">“</div>
+        <h2 class="vision-heading">Looking Ahead</h2>
+        <blockquote class="vision-quote">
+          I aspire to build intelligent software that combines technology, creativity, and meaningful user experiences. As I continue my journey in Artificial Intelligence and Software Development, I aim to contribute to innovative teams where continuous learning and impactful solutions go hand in hand.
+        </blockquote>
+        <div class="vision-author">— Nayandhana Gangadharan</div>
+      </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-header centered">
+        <div class="section-eyebrow">GET IN TOUCH</div>
+        <h2 class="section-title">Interested in Collaborating?</h2>
+        <p class="section-subtitle">Let's create something meaningful together. Reach out for internships, roles, or engineering discussions.</p>
+      </div>
+
+      <div class="contact-container">
+        <!-- Contact details -->
+        <div class="contact-info-cards">
+          <!-- Email Card -->
+          <a href="mailto:nayandhanagangadharan@gmail.com" class="contact-method-card glass-card hover-lift">
+            <div class="method-icon-box bg-blue">
+              <i data-lucide="mail" class="method-icon"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">Email Me</span>
+              <span class="method-value">nayandhanagangadharan@gmail.com</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="method-arrow"></i>
+          </a>
+
+          <!-- Phone Card -->
+          <a href="tel:+919486622505" class="contact-method-card glass-card hover-lift">
+            <div class="method-icon-box bg-sky">
+              <i data-lucide="phone" class="method-icon"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">Call / WhatsApp</span>
+              <span class="method-value">+91 9486622505</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="method-arrow"></i>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a href="https://www.linkedin.com/in/nayandhana-gangadharan" target="_blank" rel="noopener" class="contact-method-card glass-card hover-lift">
+            <div class="method-icon-box bg-indigo">
+              <i data-lucide="linkedin" class="method-icon"></i>
+            </div>
+            <div class="method-details">
+              <span class="method-label">LinkedIn Connection</span>
+              <span class="method-value">nayandhana-gangadharan</span>
+            </div>
+            <i data-lucide="arrow-up-right" class="method-arrow"></i>
+          </a>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper glass-card">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="formName" class="form-label">Your Name</label>
+                <input type="text" id="formName" class="form-input" placeholder="Elon Musk" required>
+              </div>
+              <div class="form-group">
+                <label for="formEmail" class="form-label">Email Address</label>
+                <input type="email" id="formEmail" class="form-input" placeholder="elon@spacex.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="formSubject" class="form-label">Subject</label>
+              <input type="text" id="formSubject" class="form-input" placeholder="Internship Opportunity / Project Inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="formMessage" class="form-label">Message</label>
+              <textarea id="formMessage" rows="5" class="form-input" placeholder="Hello Nayandhana, I came across your portfolio and..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit" id="formSubmitBtn">
+              Send Message <i data-lucide="send" class="btn-icon-right"></i>
+            </button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 10. Footer Section -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">NG</span>
+        <p class="footer-tagline">Building the future with technology, one project at a time.</p>
+      </div>
+      <div class="footer-links">
+        <h4 class="footer-header">Sitemap</h4>
+        <ul class="footer-nav">
+          <li><a href="#hero" onclick="scrollToSection('hero')">Home</a></li>
+          <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+          <li><a href="#skills" onclick="scrollToSection('skills')">Skills</a></li>
+          <li><a href="#projects" onclick="scrollToSection('projects')">Projects</a></li>
+          <li><a href="#education" onclick="scrollToSection('education')">Education</a></li>
+          <li><a href="#certifications" onclick="scrollToSection('certifications')">Certifications</a></li>
+          <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-socials">
+        <h4 class="footer-header">Social Networks</h4>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/nayandhana-gangadharan" target="_blank" rel="noopener" aria-label="LinkedIn Profile"><i data-lucide="linkedin"></i></a>
+          <a href="mailto:nayandhanagangadharan@gmail.com" aria-label="Email Me"><i data-lucide="mail"></i></a>
+          <a href="tel:+919486622505" aria-label="Call Me"><i data-lucide="phone"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2026 Nayandhana Gangadharan. All rights reserved.</p>
+      <p class="designer-tag">Designed with passion for technology and innovation.</p>
+    </div>
+  </footer>
+
+  <!-- Mock Resume View container for Printing (Normally hidden) -->
+  <div class="print-resume-container" id="printResume">
+    <div class="print-header">
+      <div>
+        <h1 class="print-name">NAYANDHANA GANGADHARAN</h1>
+        <p class="print-title">B.Tech Artificial Intelligence &amp; Data Science Specialist</p>
+      </div>
+      <div class="print-contact-details">
+        <p>nayandhanagangadharan@gmail.com</p>
+        <p>+91 9486622505</p>
+        <p>linkedin.com/in/nayandhana-gangadharan</p>
+      </div>
+    </div>
+
+    <div class="print-body">
+      <div class="print-section">
+        <h2 class="print-sec-title">Education</h2>
+        <div class="print-item">
+          <div class="print-item-header">
+            <strong>B.Tech. in Artificial Intelligence and Data Science</strong>
+            <span>2023 – 2027 (Expected)</span>
+          </div>
+          <div class="print-sub-info">Nandha Engineering College | CGPA: 8.676</div>
+        </div>
+        <div class="print-item">
+          <div class="print-item-header">
+            <strong>Higher Secondary Education</strong>
+            <span>2023</span>
+          </div>
+          <div class="print-sub-info">Karunya Vidya Bhavan Matriculation Hr. Sec. School | Percentage: 86.5%</div>
+        </div>
+      </div>
+
+      <div class="print-section">
+        <h2 class="print-sec-title">Selected Projects</h2>
+        <div class="print-item">
+          <div class="print-item-header">
+            <strong>Smart Hospital Management System</strong>
+            <span>2026</span>
+          </div>
+          <p class="print-item-desc">Developed a web-based healthcare coordinator optimizing patient check-ins and EHR database management. Engineered patient portals, medical charts UI, and input forms. Technologies: Java, HTML, CSS, JavaScript, SQL.</p>
+        </div>
+        <div class="print-item">
+          <div class="print-item-header">
+            <strong>IoT Gas Leakage Detection with Auto Off Regulator</strong>
+            <span>2025</span>
+          </div>
+          <p class="print-item-desc">Engineered an automated IoT security microcontroller system triggered by chemical sensors. Activates alarm systems and controls mechanical servo actuators to physically shut off the regulator. Technologies: C/C++ (Arduino), Sensors, Actuators, Circuit Design.</p>
+        </div>
+        <div class="print-item">
+          <div class="print-item-header">
+            <strong>Restaurant Management System</strong>
+            <span>2024</span>
+          </div>
+          <p class="print-item-desc">Java desktop POS application dealing with menu catalog management, receipt exports, table occupancy mappings, and end-of-day analytics. Technologies: Java (Swing), JDBC, SQL.</p>
+        </div>
+      </div>
+
+      <div class="print-section">
+        <h2 class="print-sec-title">Technical Skills</h2>
+        <p><strong>Languages:</strong> Java, Python, SQL, C/C++ (Arduino)</p>
+        <p><strong>Domains:</strong> Data Structures, Algorithms, Machine Learning, Data Analytics, UI/UX Prototyping</p>
+        <p><strong>Tools:</strong> Git, GitHub, Figma, Canva</p>
+        <p><strong>Core Strengths:</strong> Problem Solving, System Debugging, Tech Writing, Presentation, Teamwork</p>
+      </div>
+
+      <div class="print-section">
+        <h2 class="print-sec-title">Certifications</h2>
+        <p>• Cloud Computing – NPTEL Certification</p>
+        <p>• Forest Management System (Gold Elite) – NPTEL Certification</p>
+        <p>• UI/UX Design Professional Certification</p>
+        <p>• Deep Learning Workshop &amp; Neural Optimization Seminar</p>
+        <p>• Technical Paper Presentation Winner – VCET Symposium</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
